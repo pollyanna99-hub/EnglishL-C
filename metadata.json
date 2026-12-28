@@ -1,0 +1,6 @@
+{
+  "name": "Tr.Monica와 함께하는 예비고3 영어듣기",
+  "description": "2026년 전국연합학력평가 고1·고2 영어 듣기 문제은행을 바탕으로 학년과 난이도별로 연습하는 브라우저 기반 듣기 학습 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
